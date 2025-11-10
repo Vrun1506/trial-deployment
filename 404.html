@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Redirecting...</title>
+    <script type="text/javascript">
+      // If page is not found, redirect to index.html keeping the path
+      var path = window.location.pathname;
+      // Only redirect if it's not the root
+      if (path !== '/trial-deployment/' && path !== '/trial-deployment') {
+        window.location.href = '/trial-deployment/index.html' + path.replace('/trial-deployment', '');
+      }
+    </script>
+  </head>
+  <body></body>
+</html>
